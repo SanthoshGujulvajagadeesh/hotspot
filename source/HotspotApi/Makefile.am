@@ -23,7 +23,7 @@ AM_CFLAGS += -I$(top_srcdir)/source/include
 AM_CFLAGS += -I$(top_srcdir)/source/util
 AM_CFLAGS += -DWBCFG_MULTI_COMP_SUPPORT
 
-AM_LDFLAGS = -lpthread -lz -lsysevent -lsyscfg -lulog -llmapi -lnetfilter_queue -lnfnetlink -lccsp_common -ltelemetry_msgsender -ljansson
+AM_LDFLAGS = -lpthread -lz -lsysevent -lsyscfg -lulog -llmapi -lnetfilter_queue -lnfnetlink -lccsp_common_lite -ltelemetry_msgsender -ljansson
 
 libHotspotApi_la_SOURCES = libHotspot.h libHotspotApi.h HotspotApi.c HotspotLib.c HotspotJansson.c
 libHotspotApi_la_LDFLAGS = -ljansson -lsyscfg

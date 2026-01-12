@@ -24,7 +24,7 @@ AM_CFLAGS += -I$(top_srcdir)/source/util
 AM_CFLAGS += -I$(top_srcdir)/source/hotspotfd/include
 AM_CFLAGS += -I$(top_srcdir)/source/HotspotApi
 
-AM_LDFLAGS = -lpthread -lz -lsysevent -lsyscfg -lulog -llmapi -lnetfilter_queue -lnfnetlink -lccsp_common -ltelemetry_msgsender -lsecure_wrapper -lprivilege
+AM_LDFLAGS = -lpthread -lz -lsysevent -lsyscfg -lulog -llmapi -lnetfilter_queue -lnfnetlink -lccsp_common_lite -ltelemetry_msgsender -lsecure_wrapper -lprivilege
 
 CcspHotspot_SOURCES = hotspotfd.c dhcpsnooper.c ssp_messagebus_interface.c ssp_main.c ssp_action.c cosa_hotspot_dml.c plugin_main.c dm_pack_datamodel.c
 
